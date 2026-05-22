@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="BioHerbita — India's purest organic spice powders. Moringa, Garlic & Beetroot powders dehydrated at low temperatures to preserve life force. Pure Herbs, Pure India.">
+    <meta name="keywords" content="organic spices, moringa powder, garlic powder, beetroot powder, ayurvedic, herbal, superfood, India">
+    <meta name="theme-color" content="#0A1F15">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>BioHerbita | Pure Herbs • Pure India — Organic Spice Powders</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════ Announcement Bar ═══════════════════ -->
+    <div class="announcement-bar" id="announcement-bar">
+        <div class="container announcement-inner">
+            <p>🌿 Free Shipping on orders above ₹999 &nbsp;|&nbsp; Use code <strong>PURELIFE</strong> for 15% Off</p>
+            <button class="announcement-close" id="announcement-close" aria-label="Close announcement">✕</button>
+        </div>
+    </div>
+
+    <!-- ═══════════════════ Header ═══════════════════ -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#" class="logo" id="logo">
+                <div class="logo-leaf">
+                    <svg viewBox="0 0 40 40" fill="none">
+                        <circle cx="20" cy="8" r="3" fill="currentColor" opacity="0.9"/>
+                        <path d="M20 11C20 11 13 16 10 22C8 26 9 30 12 32C14 29 17 26 20 25C23 26 26 29 28 32C31 30 32 26 30 22C27 16 20 11 20 11Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-brand">BioHerbita</span>
+                    <span class="logo-tagline">Pure Herbs • Pure India</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" id="main-nav">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#products" class="nav-link">Shop</a>
+                <a href="#story" class="nav-link">Our Story</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-right">
+                <button class="cart-btn" id="open-cart" aria-label="Open Cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 01-8 0"/>
+                    </svg>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ═══════════════════ Hero ═══════════════════ -->
+        <section class="hero" id="hero">
+            <div class="hero-bg-image" style="background-image: url('assets/hero-spice-mandala.png')"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-glow"></div>
+
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <div class="hero-chip">
+                        <span class="chip-dot"></span>
+                        Rooted in Ayurveda, Made for Modern Life
+                    </div>
+                    <h1 class="hero-heading">
+                        Nature's Purest <br><span class="text-gradient">Organic Spices</span><br>From Indian Soil
+                    </h1>
+                    <p class="hero-sub">We slow-dehydrate farm-fresh produce at low temperatures to lock in every vitamin, enzyme, and life force. No chemicals. No fillers. Just pure organic energy.</p>
+                    <div class="hero-ctas">
+                        <a href="#products" class="btn btn-glow">Shop Collection</a>
+                        <button class="btn btn-outline" id="hero-video-btn">
+                            <span class="play-circle">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </span>
+                            Watch the Process
+                        </button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Organic</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat"><span class="stat-num">5000+</span><span class="stat-label">Happy Families</span></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat"><span class="stat-num">0</span><span class="stat-label">Chemicals</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <div class="scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ Trust Marquee ═══════════════════ -->
+        <section class="trust-marquee">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span>✦ 100% Organic Certified</span>
+                    <span>✦ Farm-to-Jar Purity</span>
+                    <span>✦ Zero Preservatives</span>
+                    <span>✦ Ayurvedic Heritage</span>
+                    <span>✦ Eco-Friendly Packaging</span>
+                    <span>✦ Dehydrated at Low Temps</span>
+                    <span>✦ Made in India with Love</span>
+                    <span>✦ 100% Organic Certified</span>
+                    <span>✦ Farm-to-Jar Purity</span>
+                    <span>✦ Zero Preservatives</span>
+                    <span>✦ Ayurvedic Heritage</span>
+                    <span>✦ Eco-Friendly Packaging</span>
+                    <span>✦ Dehydrated at Low Temps</span>
+                    <span>✦ Made in India with Love</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ Products ═══════════════════ -->
+        <section class="products-section" id="products">
+            <div class="container">
+                <div class="section-intro">
+                    <span class="section-tag">Our Collection</span>
+                    <h2 class="section-title">Handcrafted Organic Powders</h2>
+                    <p class="section-desc">Each jar is a vessel of concentrated plant nutrition — dehydrated slowly, ground gently, and sealed with intention.</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product: Moringa -->
+                    <article class="product-card" data-product="moringa" data-base-price="299">
+                        <div class="card-image-wrap">
+                            <div class="card-glow moringa-glow"></div>
+                            <img src="assets/moringa-jar.jpeg" alt="BioHerbita Organic Moringa Powder" class="card-img" loading="lazy">
+                            <div class="card-badges">
+                                <span class="badge badge-bestseller">★ Bestseller</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-category">Superfood</div>
+                            <h3 class="card-title">Moringa Leaf Powder</h3>
+                            <p class="card-desc">The "Miracle Tree" leaf — packed with 46 antioxidants, 36 anti-inflammatories, all 9 essential amino acids, and 7x more Vitamin C than oranges.</p>
+                            <div class="card-sizes">
+                                <button class="size-btn active" data-add="0">50g Pouch</button>
+                                <button class="size-btn" data-add="150">100g Pouch</button>
+                                <button class="size-btn" data-add="280">Glass Jar</button>
+                            </div>
+                            <div class="card-bottom">
+                                <div class="card-price">
+                                    <span class="price-old">₹399</span>
+                                    <span class="price-now">₹<span class="price-val">299</span></span>
+                                </div>
+                                <div class="card-qty">
+                                    <button class="qty-btn minus" aria-label="Decrease">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-btn plus" aria-label="Increase">+</button>
+                                </div>
+                            </div>
+                            <button class="btn btn-add-cart">
+                                <span class="btn-text">Add to Cart</span>
+                                <span class="btn-check">✓ Added</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Product: Garlic -->
+                    <article class="product-card" data-product="garlic" data-base-price="199">
+                        <div class="card-image-wrap">
+                            <div class="card-glow garlic-glow"></div>
+                            <img src="assets/garlic-jar.jpeg" alt="BioHerbita Organic Garlic Powder" class="card-img primary-img" loading="lazy">
+                            <img src="assets/garlic-pouches.jpeg" alt="BioHerbita Garlic Powder Pouches" class="card-img alt-img" loading="lazy">
+                            <div class="card-badges">
+                                <span class="badge badge-new">New Harvest</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-category">Essential Spice</div>
+                            <h3 class="card-title">Dehydrated Garlic Powder</h3>
+                            <p class="card-desc">Sun-dried single-origin garlic with intact allicin — the powerful compound linked to heart health, immunity, and antimicrobial protection.</p>
+                            <div class="card-sizes">
+                                <button class="size-btn active" data-add="0">50g Pouch</button>
+                                <button class="size-btn" data-add="100">100g Pouch</button>
+                                <button class="size-btn" data-add="220">Glass Jar</button>
+                            </div>
+                            <div class="card-bottom">
+                                <div class="card-price">
+                                    <span class="price-old">₹299</span>
+                                    <span class="price-now">₹<span class="price-val">199</span></span>
+                                </div>
+                                <div class="card-qty">
+                                    <button class="qty-btn minus" aria-label="Decrease">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-btn plus" aria-label="Increase">+</button>
+                                </div>
+                            </div>
+                            <button class="btn btn-add-cart">
+                                <span class="btn-text">Add to Cart</span>
+                                <span class="btn-check">✓ Added</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Product: Beetroot -->
+                    <article class="product-card" data-product="beetroot" data-base-price="249">
+                        <div class="card-image-wrap">
+                            <div class="card-glow beet-glow"></div>
+                            <img src="assets/beetroot-jar.png" alt="BioHerbita Organic Beetroot Powder" class="card-img" loading="lazy">
+                            <div class="card-badges">
+                                <span class="badge badge-energy">⚡ Energy</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-category">Natural Energizer</div>
+                            <h3 class="card-title">Organic Beetroot Powder</h3>
+                            <p class="card-desc">Deep-crimson beetroot dehydrated to perfection. Loaded with dietary nitrates for blood flow, iron for stamina, and betalains for detox.</p>
+                            <div class="card-sizes">
+                                <button class="size-btn active" data-add="0">50g Pouch</button>
+                                <button class="size-btn" data-add="130">100g Pouch</button>
+                                <button class="size-btn" data-add="250">Glass Jar</button>
+                            </div>
+                            <div class="card-bottom">
+                                <div class="card-price">
+                                    <span class="price-old">₹349</span>
+                                    <span class="price-now">₹<span class="price-val">249</span></span>
+                                </div>
+                                <div class="card-qty">
+                                    <button class="qty-btn minus" aria-label="Decrease">−</button>
+                                    <span class="qty-num">1</span>
+                                    <button class="qty-btn plus" aria-label="Increase">+</button>
+                                </div>
+                            </div>
+                            <button class="btn btn-add-cart">
+                                <span class="btn-text">Add to Cart</span>
+                                <span class="btn-check">✓ Added</span>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ Story / Why Us ═══════════════════ -->
+        <section class="story-section" id="story">
+            <div class="container story-inner">
+                <div class="story-visual">
+                    <div class="story-img-frame">
+                        <img src="assets/garlic-pouches.jpeg" alt="BioHerbita eco-friendly kraft pouches" loading="lazy">
+                    </div>
+                    <div class="story-floating-card">
+                        <span class="sfc-number">10+</span>
+                        <span class="sfc-text">Organic Farm Partners</span>
+                    </div>
+                </div>
+                <div class="story-content">
+                    <span class="section-tag">Our Philosophy</span>
+                    <h2 class="section-title">From the Earth, <em>With Reverence</em></h2>
+                    <p class="story-text">BioHerbita was born from a simple truth — <strong>food is medicine</strong>. In ancient India, every kitchen was an Ayurvedic pharmacy. Spices weren't just flavor — they were life force, <em>prana</em>.</p>
+                    <p class="story-text">We bring that wisdom back. Our powders are dehydrated below 45°C to protect the living enzymes, antioxidants, and essential oils that make organic produce truly healing.</p>
+
+                    <div class="story-features">
+                        <div class="sf-item">
+                            <div class="sf-icon">🌱</div>
+                            <div><strong>Organic Certified</strong><br><span>Grown without pesticides or synthetic fertilizers</span></div>
+                        </div>
+                        <div class="sf-item">
+                            <div class="sf-icon">🔬</div>
+                            <div><strong>Lab Tested</strong><br><span>Every batch tested for purity & heavy metals</span></div>
+                        </div>
+                        <div class="sf-item">
+                            <div class="sf-icon">♻️</div>
+                            <div><strong>Eco Packaging</strong><br><span>Kraft pouches & reusable glass jars</span></div>
+                        </div>
+                        <div class="sf-item">
+                            <div class="sf-icon">🇮🇳</div>
+                            <div><strong>Made in India</strong><br><span>Supporting local farmers & rural communities</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ Process ═══════════════════ -->
+        <section class="process-section" id="process">
+            <div class="container">
+                <div class="section-intro">
+                    <span class="section-tag">Our Process</span>
+                    <h2 class="section-title">From Farm to Your Kitchen</h2>
+                    <p class="section-desc">Every step is designed to preserve the life energy of each plant.</p>
+                </div>
+
+                <div class="process-timeline">
+                    <div class="process-step" data-step="1">
+                        <div class="step-marker">
+                            <span class="step-num">01</span>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-icon">🚜</div>
+                            <h3>Ethical Sourcing</h3>
+                            <p>Hand-picked from certified organic farms across India. We visit every farm and build direct relationships with growers.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step" data-step="2">
+                        <div class="step-marker">
+                            <span class="step-num">02</span>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-icon">💧</div>
+                            <h3>Triple Wash</h3>
+                            <p>Fresh produce is triple-washed in purified water, hand-sorted to reject any imperfections, ensuring only the finest enters our facility.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step" data-step="3">
+                        <div class="step-marker">
+                            <span class="step-num">03</span>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-icon">🔪</div>
+                            <h3>Precision Slicing</h3>
+                            <p>Vegetables are uniformly sliced thin for even drying. Consistent thickness means consistent quality in every batch.</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step" data-step="4">
+                        <div class="step-marker">
+                            <span class="step-num">04</span>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-icon">🌡️</div>
+                            <h3>Low-Temp Dehydration</h3>
+                            <p>Slowly dehydrated below 45°C for 12-18 hours. This "raw food" method preserves enzymes, vitamins, and the plant's life force (prana).</p>
+                        </div>
+                    </div>
+
+                    <div class="process-step" data-step="5">
+                        <div class="step-marker">
+                            <span class="step-num">05</span>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-icon">⚙️</div>
+                            <h3>Cool Grinding & Sealing</h3>
+                            <p>Milled into ultra-fine powder without generating heat. Immediately sealed in airtight kraft pouches or glass jars to lock in freshness.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-video-cta">
+                    <button class="btn btn-glow" id="process-video-btn">
+                        <span class="play-circle">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                        </span>
+                        Watch Beetroot Powder Being Made
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ Testimonials ═══════════════════ -->
+        <section class="reviews-section" id="reviews">
+            <div class="container">
+                <div class="section-intro">
+                    <span class="section-tag">Loved by Thousands</span>
+                    <h2 class="section-title">What Our Community Says</h2>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"The moringa powder is the freshest I've ever tasted. You can actually smell the chlorophyll! My smoothies have leveled up completely."</p>
+                        <div class="review-author">
+                            <div class="author-avatar">P</div>
+                            <div><strong>Priya Sharma</strong><br><span>Bengaluru</span></div>
+                        </div>
+                    </div>
+                    <div class="review-card featured-review">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"I was skeptical about ordering spices online, but BioHerbita changed my mind. The garlic powder has real garlic flavor — not that dusty nonsense from supermarkets. Our entire family is hooked."</p>
+                        <div class="review-author">
+                            <div class="author-avatar">R</div>
+                            <div><strong>Rajesh Patel</strong><br><span>Mumbai</span></div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <p class="review-text">"The beetroot powder is amazing for pre-workout. Natural energy without any jitters. Plus the glass jar packaging is beautiful — I reuse them!"</p>
+                        <div class="review-author">
+                            <div class="author-avatar">A</div>
+                            <div><strong>Ananya Iyer</strong><br><span>Chennai</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════ Newsletter CTA ═══════════════════ -->
+        <section class="cta-section" id="contact">
+            <div class="cta-bg-pattern"></div>
+            <div class="container cta-inner">
+                <span class="section-tag">Join the Pure Living Movement</span>
+                <h2 class="cta-title">Get 15% Off Your First Order</h2>
+                <p class="cta-desc">Subscribe for farm stories, new product drops, Ayurvedic recipes, and exclusive member-only discounts.</p>
+                <form class="cta-form" id="cta-form">
+                    <div class="input-group">
+                        <input type="email" placeholder="Enter your email" required class="cta-input" id="cta-email" aria-label="Email">
+                        <button type="submit" class="btn btn-glow">Get My 15% Off</button>
+                    </div>
+                </form>
+                <p class="cta-success" id="cta-success">🎉 Welcome to the family! Check your inbox for your discount code.</p>
+                <p class="cta-micro">No spam, ever. Unsubscribe anytime. We respect your prana. 🙏</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══════════════════ Footer ═══════════════════ -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <div class="logo-leaf">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="8" r="3" fill="currentColor" opacity="0.9"/>
+                            <path d="M20 11C20 11 13 16 10 22C8 26 9 30 12 32C14 29 17 26 20 25C23 26 26 29 28 32C31 30 32 26 30 22C27 16 20 11 20 11Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-brand">BioHerbita</span>
+                        <span class="logo-tagline">Pure Herbs • Pure India</span>
+                    </div>
+                </a>
+                <p class="footer-desc">Nourishing India with unadulterated, farm-to-jar organic spice powders. Every product preserves the healing intelligence of nature.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="#products">Moringa Powder</a>
+                <a href="#products">Garlic Powder</a>
+                <a href="#products">Beetroot Powder</a>
+                <a href="#products">Gift Boxes</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#story">Our Story</a>
+                <a href="#process">How It's Made</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#">Blog</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Support</h4>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">FAQ</a>
+                <a href="#">Track Order</a>
+                <a href="mailto:hello@bioherbita.com">hello@bioherbita.com</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>© 2026 BioHerbita. Crafted with 🌿 in India.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════ Cart Drawer ═══════════════════ -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true">
+        <div class="cart-header">
+            <h2>Your Cart <span class="cart-header-count" id="cart-header-count">(0)</span></h2>
+            <button class="cart-close" id="cart-close" aria-label="Close Cart">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+
+        <div class="cart-shipping-bar">
+            <p id="shipping-text">Add ₹999 more for <strong>FREE Shipping</strong> 🚚</p>
+            <div class="shipping-track"><div class="shipping-fill" id="shipping-fill"></div></div>
+        </div>
+
+        <div class="cart-body" id="cart-body">
+            <div class="cart-empty" id="cart-empty">
+                <div class="empty-lottie">🧘‍♀️</div>
+                <p>Your cart is at peace.</p>
+                <span>Add some organic goodness!</span>
+                <a href="#products" class="btn btn-glow cart-close-link">Browse Products</a>
+            </div>
+        </div>
+
+        <div class="cart-footer" id="cart-footer">
+            <div class="cart-totals">
+                <div class="ct-row"><span>Subtotal</span><span>₹<span id="subtotal-val">0</span></span></div>
+                <div class="ct-row"><span>Shipping</span><span id="shipping-val">Calculated at checkout</span></div>
+                <div class="ct-row ct-total"><span>Total</span><span>₹<span id="total-val">0</span></span></div>
+            </div>
+            <button class="btn btn-glow checkout-btn" id="checkout-btn" disabled>
+                Secure Checkout →
+            </button>
+            <p class="cart-trust">🔒 256-bit SSL Encryption &nbsp;•&nbsp; 30-Day Returns</p>
+        </div>
+    </aside>
+
+    <!-- ═══════════════════ Video Modal ═══════════════════ -->
+    <div class="video-modal" id="video-modal">
+        <div class="video-modal-inner">
+            <button class="video-close" id="video-close" aria-label="Close Video">✕</button>
+            <video id="video-player" controls preload="metadata" poster="assets/hero-spice-mandala.png">
+                <source src="assets/beetroot-process.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- ═══════════════════ Mobile Sticky Bottom Bar ═══════════════════ -->
+    <nav class="mobile-bottom-bar" id="mobile-bottom-bar">
+        <a href="#products" class="mbb-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+            <span>Shop</span>
+        </a>
+        <a href="https://wa.me/919876543210?text=Hi%20BioHerbita!%20I'm%20interested%20in%20your%20organic%20spices" class="mbb-item mbb-whatsapp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span>WhatsApp</span>
+        </a>
+        <button class="mbb-item mbb-cart" id="mbb-cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+            <span>Cart (<span id="mbb-cart-count">0</span>)</span>
+        </button>
+        <a href="tel:+919876543210" class="mbb-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>Call</span>
+        </a>
+    </nav>
+
+    <!-- ═══════════════════ Floating WhatsApp Button (Mobile) ═══════════════════ -->
+    <a href="https://wa.me/919876543210?text=Hi%20BioHerbita!%20I'd%20like%20to%20order%20organic%20spices" class="floating-whatsapp" id="floating-wa" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="wa-tooltip">Order Now</span>
+    </a>
+
+    <script src="app.js"></script>
+</body>
+</html>
